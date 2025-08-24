@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <!-- <link rel="stylesheet" href="responsive.css"> -->
+    <script src="https://kit.fontawesome.com/849f23b1c0.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="brand-logo">
+                <a href="#">Trendy Threads</a>
+            </div>
+            <button class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./shop.html">Shop</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="slider">
+        <div class="slides">
+
+            <div class="slide">
+                <div class="item"><a href="./shop.html#dress"><img src="./images/products/p1.png" alt="Dress 1"><p>Dress 1</p></a></div>
+                <div class="item"><a href="./shop.html#dress"><img src="./images/products/p3.png" alt="Dress 3"><p>Dress 3</p></a></div>
+                <div class="item"><a href="./shop.html#dress"><img src="./images/products/p2.png" alt="Dress 2"><p>Dress 2</p></a></div>
+                <div class="item"><a href="./shop.html#dress"><img src="./images/products/p4.png" alt="Dress 4"><p>Dress 4</p></a></div>
+            </div>
+    
+            <div class="slide">
+
+                <div class="item"><a href="./shop.html#Trousers"><img src="./images/products/tr1.webp" alt="Trouser 2"><p>Trouser 1</p></a></div>
+                <div class="item"><a href="./shop.html#Trousers"><img src="./images/products/tr3.webp" alt="Trouser 2"><p>Trouser 2</p></a></div>
+                <div class="item"><a href="./shop.html#Trousers"><img src="./images/products/tr4.webp" alt="Trouser 3"><p>Trouser 3</p></a></div>
+                <div class="item"><a href="./shop.html#Trousers"><img src="./images/products/tr5.webp" alt="Trouser 4"><p>Trouser 4</p></a></div>
+            </div>
+
+            <div class="slide">
+                
+                <div class="item"><a href="./shop.html#bags"><img src="./images/products/bag1.webp" alt="Bag 1"><p>Multicolor Tote Bag<</p></a></div>
+                <div class="item"><a href="./shop.html#bags"><img src="./images/products/bag3.webp" alt="Bag 1"><p>Red Canvas Handbag</p></a></div>
+                <div class="item"><a href="./shop.html#bags"><img src="./images/products/bag4.webp" alt="Bag 1"><p>Blue Canvas Handbag</p></a></div>
+                <div class="item"><a href="./shop.html#bags"><img src="./images/products/bag2.webp" alt="Bag 1"><p>Multicolor Velvet Tote Bag</p></a></div>
+            </div>
+
+            <div class="slide">
+                
+                <div class="item"><img src="./images/products/footwear/9a.webp" alt="footwear 1"><p>Maroon Polyester khussa</p></a></div>
+                <div class="item"><img src="./images/products/footwear/10.webp" alt="footwear 2"><p>Red Velvet Khussa</p></a><</div>
+                <div class="item"><img src="./images/products/footwear/11.webp" alt="footwear 3"><p>Off White Raw Silk Chappal</p></a><</div>
+                <div class="item"><img src="./images/products/footwear/12.webp" alt="footwear 4"><p>Blue Polyester Chappal</p>/a></div>
+            </div>
+
+            <div class="slide">
+                <div class="item"><img src="./images/products/jwellery/bang1.webp" alt="Bag 1"><p>Multicolor Bangles</p></div>
+                <div class="item"><img src="./images/products/jwellery/bang2.webp" alt="Bag 1"><p>Multicolor Bangles</p></div>
+                <div class="item"><img src="./images/products/jwellery/bang3.webp" alt="Bag 1"><p>Multicolor Bangles</p></div>
+                <div class="item"><img src="./images/products/jwellery/bang4.webp" alt="Bag 1"><p>Multicolor Bangles</p></div>
+            
+            </div>
+        </div>
+    
+        <!-- Navigation Buttons -->
+        <button id="sliderbutton" class="prev" onclick="prevSlide()">&#10094;</button>
+        <button id="sliderbutton" class="next" onclick="nextSlide()">&#10095;</button>
+    </div>
+
+    <section id="feature" class="section-p1">
+
+        <div id="div1" class="fe-box">
+            <img src="./images/features/f1.png" alt="feature">
+            <h6>Free Shipping</h6>
+        </div>
+
+        <div id="div2" class="fe-box">
+            <img src="./images/features/f2.png" alt="feature">
+            <h6>Online Order</h6>
+        </div>
+
+        <div id="div3" class="fe-box">
+            <img src="./images/features/f3.png" alt="feature">
+            <h6>Save Money</h6>
+        </div>
+
+        <div id="div6" class="fe-box">
+            <img src="./images/features/f6.png" alt="feature">
+            <h6>24/7 Supoort</h6>
+        </div>
+
+    </section>
+
+    <section id="product1" class="section-p1">
+        <h2>Top-Selling Items</h2>
+        <p>New Summer Collection</p>
+
+        <div class="pro-container">
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=1';">
+                <img src="./images/products/p1.png" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>Lawn Printed Shirt And Dupatta</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 2,500</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=2';">
+                <img src="./images/products/p2.png" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>3 Piece Embroidered Suit </h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 4,000</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=3';">
+                <img src="./images/products/p3.png" alt=".">
+                <div class="des">
+                    <span>Trendy threads</span>
+                    <h5>3 Piece Embroidered Suit</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 4,000</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=4';">
+                <img src="./images/products/p4.png" alt=".">
+                <div class="des">
+                    <span>Trendy threads</span>
+                    <h5>3 Piece Embroidered Suit</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 4,000</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=5';">
+                <img src="./images/products/p5.png" alt=".">
+                <div class="des">
+                    <span>Trendy threads</span>
+                    <h5>Yarn Dyed Embroidered Co-Ord Set</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 3,500</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=6';">
+                <img src="./images/products/p6.png" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>3 Piece Lawn Gold And Lacquer Printed Suit</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 4,000</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=7';">
+                <img src="./images/products/p7.png" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>Dyed Cambric Screen Print Shirt With Trouser</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 3,500</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=8';">
+                <img src="./images/products/p8.png" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>3 Piece Lawn Embroidered Suit</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 4,000</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="banner" class="section-m1">
+        <h4>Repair Services</h4>
+        <h2>Upto <span> 70% Off </span> On All Items</h2>
+        <button class="butt">Explore More</button>
+    </section>
+
+    <section id="product1" class="section-p1">
+        <h2>New Arrivals</h2>
+        <p>New Summer Collection</p>
+
+        <div class="pro-container">
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=9';">
+                <img src="./images/products/na1.webp" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>Dyed Cambric Screen Print Shirt With Trouser</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 3,500</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=10';">
+                <img src="./images/products/na2.webp" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>3 Piece Embroidered Suit </h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 3,500</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=11';">
+                <img src="./images/products/na3.webp" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>3 Piece Embroidered Suit</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 3,500</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=12';">
+                <img src="./images/products/na4.webp" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>3 Piece Embroidered Suit</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 3,500</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=13';">
+                <img src="./images/products/na5.webp" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>3 Piece Lawn Gold And Lacquer Printed Suit</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 4,000</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=14';">
+                <img src="./images/products/na6.webp" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>Chambray Embroidered Shirt</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 2,000</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=15';">
+                <img src="./images/products/na10.webp" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>Chambray Embroidered Shirt</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 2,000</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=16';">
+                <img src="./images/products/na8.webp" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>Digital Printed Cambric Shirt</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 2,000</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=17';">
+                <img src="./images/products/na18.webp" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>Trouser</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 2,000</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=18';">
+                <img src="./images/products/na19.webp" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>Trouser</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 2,000</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=19';">
+                <img src="./images/products/na20.webp" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>Basic Wide Leg Trouser</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 2,000</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="pro" onclick="window.location.href='sproduct.html?id=20';">
+                <img src="./images/products/na21.webp" alt=".">
+                <div class="des">
+                    <span>Trendy Threads</span>
+                    <h5>High Rise Straight Fit Trouser</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <h4>PKR 2,000</h4>
+                </div>
+                <a href="#"><i id="ab1" class="fal fa-shopping-cart"></i></a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="sm-banner" class="section-p1">
+        <div class="banner-box">
+            <h4>crazy deals</h4>
+            <h2>On Trendy Threads</h2>
+            <p><span>the best classic dress is on sale at Trendy Threads</span></p>
+            <button>Learn More</button>
+        </div>
+
+        <div id="banner2" class="banner-box banner-box2">
+            <h4>Winter / Spring</h4>
+            <h2>upcoming season</h2>
+            <p><span>the best classic dress is on sale at Trendy Threads</span></p>
+            <a href="./shop3.html#upcoming"><button>collection</button></a>
+            
+        </div>
+    </section>
+
+    <section id="shopButton">
+        <div>
+            <a href="./shop.html"><button>Shop Now <i class="fal fa-long-arrow-alt-right"></i></button></a>
+
+        </div>
+    </section>
+
+    <section id="newsletter" class="section-p1 section-m1">
+        <div class="newstext">
+            <h4>Sign up for news letter</h4>
+            <p>get e-mail about our latest shop and <span>special offers</span></p>
+        </div>
+
+        <div class="form">
+            <input type="text" placeholder="Your Email address">
+            <button>Sign Up</button>
+        </div>
+    </section>
+
+    <section id="footer" class="section-p1 section-m1">
+        <div class="col">
+            <h4 id="footHead">Trendy Threads</h4>
+            <h4>Contact</h4>
+            <p><strong>Address: </strong> A-788 North Nazimabad Karachi</p>
+            <p><strong>Phone: </strong>03331234567</p>
+            <p><strong>Hours: </strong>10:00 am - 5:00 pm</p>
+            <div class="follow">
+                <h4>Follow us</h4>
+                <div class="icons">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About Us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Considtions</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="#">Sign in</a>
+            <a href="#">View Cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My Order</a>
+            <a href="#">Help</a>
+        </div>
+
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>From App Store Or Google Play</p>
+            <div class="row">
+                <a href="https://www.apple.com/app-store/" target="_blank"><img src="./images/pay/app.jpg" alt=""></a>
+                <a href="https://play.google.com/store/apps" target="_blank"><img src="./images/pay/play.jpg"
+                        alt=""></a>
+            </div>
+            <p>Secured Payment Gateways</p>
+            <img src="./images/pay/pay.png" alt="">
+        </div>
+    </section>
+
+    <section id="copyright">
+        <div class="copy">
+            <p>&#169 2024, Trendy-Threads etc - Pvt. Ltd.</p>
+        </div>
+    </section>
+
+</body>
+
+</html>
+    
+    <script src="./script.js"></script>
+</body>
+</html>
